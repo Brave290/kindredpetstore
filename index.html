@@ -1,0 +1,2619 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta
+      name="viewport"
+      content="width=device-width, initial-scale=1.0, viewport-fit=cover"
+    />
+    <meta
+      name="description"
+      content="Kindred — Premium pet essentials crafted for the modern, conscious pet parent. Sustainable, designer-quality products for dogs and cats."
+    />
+    <meta property="og:title" content="Kindred — Premium Pet Essentials" />
+    <meta
+      property="og:description"
+      content="Thoughtfully crafted, sustainably made pet essentials. Shop our bestsellers today."
+    />
+    <meta property="og:type" content="website" />
+    <meta
+      property="og:image"
+      content="https://images.pexels.com/photos/1741205/pexels-photo-1741205.jpeg?auto=compress&cs=tinysrgb&w=1200"
+    />
+    <meta property="og:url" content="https://kindredpets.com" />
+    <meta name="twitter:card" content="summary_large_image" />
+
+    <title>
+      Kindred — Premium Pet Essentials | Sustainable Design for Modern Pets
+    </title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:opsz,wght@14..32,300;14..32,400;14..32,500;14..32,600;14..32,700;14..32,800&family=Playfair+Display:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500&display=swap"
+      rel="stylesheet"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css"
+    />
+
+    <style>
+      /* ================================================================
+       CSS RESET & DESIGN TOKENS
+       ================================================================ */
+      * {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+      }
+
+      :root {
+        --color-surface: #fbfbfd;
+        --color-surface-rgb: 251, 251, 253;
+        --color-surface-alt: #f5f5f7;
+        --color-card: #ffffff;
+        --color-text: #1d1d1f;
+        --color-text-secondary: #515154;
+        --color-text-tertiary: #86868b;
+        --color-inverse: #ffffff;
+        --color-border: #e8e8ed;
+        --color-accent: #1d1d1f;
+        --color-whatsapp: #25d366;
+        --color-highlight: #ff6b6b;
+        --color-star: #f5c542;
+        --color-sale: #ff3b30;
+        --shadow-sm: 0 2px 8px rgba(0, 0, 0, 0.04),
+          0 8px 20px rgba(0, 0, 0, 0.04);
+        --shadow-md: 0 12px 24px rgba(0, 0, 0, 0.08);
+        --shadow-lg: 0 20px 40px -12px rgba(0, 0, 0, 0.12);
+        --shadow-xl: 0 30px 50px -15px rgba(0, 0, 0, 0.15);
+        --transition: all 0.3s cubic-bezier(0.2, 0.9, 0.4, 1.1);
+        --transition-smooth: all 0.5s cubic-bezier(0.16, 1, 0.3, 1);
+      }
+
+      body.dark {
+        --color-surface: #0a0a0f;
+        --color-surface-rgb: 10, 10, 15;
+        --color-surface-alt: #121217;
+        --color-card: #1c1c24;
+        --color-text: #f5f5f7;
+        --color-text-secondary: #d1d1d6;
+        --color-text-tertiary: #8e8e93;
+        --color-inverse: #1d1d1f;
+        --color-border: #2c2c30;
+        --color-accent: #f5f5f7;
+      }
+
+      body {
+        font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI',
+          sans-serif;
+        background-color: var(--color-surface);
+        color: var(--color-text);
+        line-height: 1.6;
+        transition: background-color 0.3s ease, color 0.3s ease;
+        padding-top: 72px;
+        scroll-behavior: smooth;
+      }
+
+      h1,
+      h2,
+      h3,
+      h4,
+      h5,
+      h6 {
+        color: var(--color-text);
+        font-weight: 700;
+        letter-spacing: -0.02em;
+      }
+      h1 {
+        font-size: 60px;
+        line-height: 1.08;
+        letter-spacing: -0.03em;
+      }
+      h2 {
+        font-size: 42px;
+        line-height: 1.15;
+        letter-spacing: -0.02em;
+      }
+      h3 {
+        font-size: 26px;
+        line-height: 1.3;
+      }
+      h4 {
+        font-size: 19px;
+        line-height: 1.4;
+      }
+      p {
+        color: var(--color-text-secondary);
+        line-height: 1.65;
+      }
+
+      @media (max-width: 768px) {
+        h1 {
+          font-size: 40px;
+        }
+        h2 {
+          font-size: 30px;
+        }
+        h3 {
+          font-size: 22px;
+        }
+        body {
+          padding-top: 64px;
+        }
+      }
+
+      .container {
+        max-width: 1280px;
+        margin: 0 auto;
+        padding: 0 48px;
+      }
+      @media (max-width: 768px) {
+        .container {
+          padding: 0 20px;
+        }
+      }
+
+      /* Skip link */
+      .skip-link {
+        position: absolute;
+        top: -100px;
+        left: 16px;
+        background: var(--color-accent);
+        color: var(--color-inverse);
+        padding: 12px 24px;
+        border-radius: 8px;
+        z-index: 10000;
+        transition: top 0.2s;
+        text-decoration: none;
+        font-weight: 600;
+      }
+      .skip-link:focus {
+        top: 16px;
+      }
+
+      /* ================================================================
+       PRELOADER
+       ================================================================ */
+      .preloader {
+        position: fixed;
+        inset: 0;
+        background: var(--color-surface);
+        z-index: 9999;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        justify-content: center;
+        gap: 24px;
+        transition: opacity 0.5s ease, visibility 0.5s ease;
+      }
+      .preloader.fade-out {
+        opacity: 0;
+        visibility: hidden;
+        pointer-events: none;
+      }
+      .preloader-circle {
+        width: 64px;
+        height: 64px;
+        border-radius: 50%;
+        background: linear-gradient(135deg, #1e1e2f, #3a3b4c);
+        animation: preloaderPulse 1.2s ease-in-out infinite;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        box-shadow: 0 8px 32px rgba(30, 30, 47, 0.3);
+      }
+      @keyframes preloaderPulse {
+        0%,
+        100% {
+          transform: scale(0.9);
+          opacity: 0.6;
+        }
+        50% {
+          transform: scale(1.05);
+          opacity: 1;
+        }
+      }
+      .preloader-progress {
+        width: 200px;
+        height: 3px;
+        background: var(--color-border);
+        border-radius: 4px;
+        overflow: hidden;
+      }
+      .preloader-progress-bar {
+        height: 100%;
+        background: linear-gradient(90deg, var(--color-whatsapp), #3a3b4c);
+        border-radius: 4px;
+        width: 0%;
+        transition: width 0.4s ease;
+      }
+      .preloader-text {
+        font-size: 13px;
+        color: var(--color-text-tertiary);
+        font-weight: 500;
+        letter-spacing: 0.5px;
+      }
+
+      /* ================================================================
+       NAVBAR
+       ================================================================ */
+      .navbar {
+        position: fixed;
+        top: 0;
+        left: 0;
+        right: 0;
+        z-index: 1000;
+        backdrop-filter: blur(20px);
+        -webkit-backdrop-filter: blur(20px);
+        background: rgba(var(--color-surface-rgb), 0.82);
+        border-bottom: 1px solid var(--color-border);
+        padding: 15px 48px;
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        transition: var(--transition);
+      }
+      @media (max-width: 768px) {
+        .navbar {
+          padding: 12px 20px;
+        }
+      }
+
+      .logo {
+        font-weight: 800;
+        font-size: 23px;
+        background: linear-gradient(135deg, #1e1e2f, #3a3b4c);
+        -webkit-background-clip: text;
+        background-clip: text;
+        color: transparent;
+        text-decoration: none;
+        letter-spacing: -0.5px;
+      }
+
+      .nav-links {
+        display: flex;
+        gap: 36px;
+        align-items: center;
+      }
+      .nav-links a {
+        text-decoration: none;
+        font-size: 14px;
+        font-weight: 500;
+        color: var(--color-text-secondary);
+        transition: var(--transition);
+        position: relative;
+      }
+      .nav-links a::after {
+        content: '';
+        position: absolute;
+        bottom: -5px;
+        left: 0;
+        width: 0;
+        height: 2px;
+        background: var(--color-text);
+        transition: width 0.3s ease;
+      }
+      .nav-links a:hover::after,
+      .nav-links a.active::after {
+        width: 100%;
+      }
+      .nav-links a:hover,
+      .nav-links a.active {
+        color: var(--color-text);
+      }
+      @media (max-width: 768px) {
+        .nav-links {
+          display: none;
+        }
+      }
+
+      .hamburger {
+        display: none;
+        font-size: 26px;
+        cursor: pointer;
+        background: none;
+        border: none;
+        z-index: 1001;
+        color: var(--color-text);
+      }
+      @media (max-width: 768px) {
+        .hamburger {
+          display: block;
+        }
+      }
+
+      .mobile-nav {
+        position: fixed;
+        top: 0;
+        right: -100%;
+        width: 300px;
+        max-width: 85vw;
+        height: 100vh;
+        background: var(--color-card);
+        backdrop-filter: blur(30px);
+        z-index: 1002;
+        transition: right 0.45s cubic-bezier(0.16, 1, 0.3, 1);
+        padding: 90px 28px 28px;
+        box-shadow: var(--shadow-xl);
+        overflow-y: auto;
+      }
+      .mobile-nav.open {
+        right: 0;
+      }
+      .mobile-nav a {
+        display: block;
+        padding: 16px 0;
+        text-decoration: none;
+        font-size: 18px;
+        font-weight: 500;
+        color: var(--color-text);
+        border-bottom: 0.5px solid var(--color-border);
+        transition: var(--transition);
+      }
+      .mobile-nav a:hover {
+        padding-left: 10px;
+        color: var(--color-whatsapp);
+      }
+
+      .close-menu {
+        position: absolute;
+        top: 20px;
+        right: 20px;
+        font-size: 30px;
+        background: none;
+        border: none;
+        cursor: pointer;
+        color: var(--color-text);
+        width: 40px;
+        height: 40px;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        border-radius: 50%;
+        transition: var(--transition);
+      }
+      .close-menu:hover {
+        background: var(--color-border);
+      }
+
+      .overlay {
+        position: fixed;
+        inset: 0;
+        background: rgba(0, 0, 0, 0.5);
+        z-index: 1001;
+        opacity: 0;
+        visibility: hidden;
+        transition: opacity 0.3s ease;
+      }
+      .overlay.active {
+        opacity: 1;
+        visibility: visible;
+      }
+
+      /* ================================================================
+       BUTTONS
+       ================================================================ */
+      .btn-primary {
+        background: var(--color-accent);
+        color: var(--color-inverse);
+        padding: 13px 30px;
+        border-radius: 100px;
+        font-weight: 600;
+        font-size: 15px;
+        border: none;
+        cursor: pointer;
+        transition: var(--transition);
+        display: inline-flex;
+        align-items: center;
+        gap: 9px;
+        text-decoration: none;
+        box-shadow: var(--shadow-sm);
+        font-family: 'Inter', sans-serif;
+      }
+      .btn-primary:hover {
+        transform: translateY(-2px);
+        box-shadow: var(--shadow-md);
+        opacity: 0.94;
+      }
+
+      .btn-outline {
+        background: transparent;
+        border: 1.5px solid var(--color-border);
+        color: var(--color-text);
+        padding: 12px 28px;
+        border-radius: 100px;
+        font-weight: 500;
+        cursor: pointer;
+        transition: var(--transition);
+        text-decoration: none;
+        display: inline-flex;
+        align-items: center;
+        gap: 8px;
+        font-family: 'Inter', sans-serif;
+      }
+      .btn-outline:hover {
+        border-color: var(--color-text);
+        background: rgba(128, 128, 128, 0.04);
+        transform: translateY(-2px);
+      }
+
+      .btn-whatsapp {
+        background: var(--color-whatsapp);
+        color: white;
+        padding: 13px 26px;
+        border-radius: 100px;
+        font-weight: 600;
+        border: none;
+        cursor: pointer;
+        transition: var(--transition);
+        display: inline-flex;
+        align-items: center;
+        gap: 9px;
+        font-family: 'Inter', sans-serif;
+      }
+      .btn-whatsapp:hover {
+        transform: scale(1.02);
+        filter: brightness(1.06);
+      }
+
+      /* Icon Buttons */
+      .icon-btn {
+        background: none;
+        border: none;
+        cursor: pointer;
+        font-size: 18px;
+        padding: 8px;
+        border-radius: 50%;
+        transition: var(--transition);
+        width: 38px;
+        height: 38px;
+        color: var(--color-text);
+        position: relative;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        text-decoration: none;
+      }
+      .icon-btn:hover {
+        background: var(--color-border);
+        transform: scale(1.05);
+      }
+
+      /* Cart Count Badge */
+      .cart-count {
+        position: absolute;
+        top: -2px;
+        right: -2px;
+        background: var(--color-text);
+        color: var(--color-inverse);
+        font-size: 10px;
+        border-radius: 50%;
+        width: 17px;
+        height: 17px;
+        display: none;
+        align-items: center;
+        justify-content: center;
+        font-weight: 700;
+      }
+
+      /* ================================================================
+       CART OVERLAY
+       ================================================================ */
+      .cart-overlay {
+        position: fixed;
+        top: 0;
+        right: -100%;
+        width: 100%;
+        max-width: 420px;
+        height: 100vh;
+        height: 100dvh;
+        background: var(--color-card);
+        z-index: 2000;
+        transition: right 0.45s cubic-bezier(0.16, 1, 0.3, 1);
+        box-shadow: var(--shadow-xl);
+        overflow-y: auto;
+        display: flex;
+        flex-direction: column;
+      }
+      @media (max-width: 640px) {
+        .cart-overlay {
+          max-width: 320px;
+        }
+      }
+      .cart-overlay.open {
+        right: 0;
+      }
+
+      .cart-header {
+        padding: 24px;
+        border-bottom: 0.5px solid var(--color-border);
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+      }
+      .cart-header h3 {
+        font-size: 20px;
+      }
+
+      .close-cart {
+        background: none;
+        border: none;
+        font-size: 28px;
+        cursor: pointer;
+        color: var(--color-text);
+        transition: var(--transition);
+        width: 36px;
+        height: 36px;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        border-radius: 50%;
+      }
+      .close-cart:hover {
+        background: var(--color-border);
+        transform: rotate(90deg);
+      }
+
+      .cart-items {
+        padding: 20px;
+        flex: 1;
+        min-height: 200px;
+      }
+
+      .cart-empty-state {
+        text-align: center;
+        padding: 60px 20px;
+        color: var(--color-text-tertiary);
+      }
+      .cart-empty-state i {
+        font-size: 52px;
+        margin-bottom: 16px;
+        display: block;
+        opacity: 0.4;
+      }
+
+      .cart-item {
+        display: flex;
+        gap: 14px;
+        margin-bottom: 20px;
+        padding-bottom: 18px;
+        border-bottom: 0.5px solid var(--color-border);
+      }
+      .cart-item-img {
+        width: 64px;
+        height: 64px;
+        border-radius: 14px;
+        object-fit: cover;
+        flex-shrink: 0;
+      }
+
+      .quantity-btn {
+        background: var(--color-card);
+        border: 1px solid var(--color-border);
+        padding: 4px 10px;
+        border-radius: 8px;
+        cursor: pointer;
+        transition: var(--transition);
+        color: var(--color-text);
+        font-weight: 600;
+        font-size: 13px;
+      }
+      .quantity-btn:hover {
+        background: var(--color-text);
+        color: var(--color-inverse);
+      }
+
+      .cart-item-remove {
+        background: none;
+        border: 1px solid var(--color-sale);
+        color: var(--color-sale);
+        padding: 4px 10px;
+        border-radius: 8px;
+        cursor: pointer;
+        font-weight: 600;
+        font-size: 12px;
+        transition: var(--transition);
+      }
+      .cart-item-remove:hover {
+        background: var(--color-sale);
+        color: white;
+      }
+
+      .cart-footer {
+        padding: 20px;
+        border-top: 0.5px solid var(--color-border);
+        background: var(--color-card);
+        position: sticky;
+        bottom: 0;
+      }
+      .cart-footer .btn-whatsapp {
+        width: 100%;
+        justify-content: center;
+      }
+
+      /* ================================================================
+       BACK TO TOP
+       ================================================================ */
+      .back-to-top {
+        position: fixed;
+        bottom: 24px;
+        right: 24px;
+        width: 48px;
+        height: 48px;
+        background: var(--color-accent);
+        color: var(--color-inverse);
+        border: none;
+        border-radius: 50%;
+        cursor: pointer;
+        display: none;
+        align-items: center;
+        justify-content: center;
+        font-size: 20px;
+        transition: var(--transition);
+        z-index: 998;
+        box-shadow: var(--shadow-md);
+      }
+      .back-to-top.show {
+        display: flex;
+      }
+      .back-to-top:hover {
+        transform: translateY(-4px);
+        background: var(--color-whatsapp);
+      }
+
+      /* ================================================================
+       HERO SECTION
+       ================================================================ */
+      .hero-section {
+        padding: 50px 0 70px;
+      }
+      .hero-wrapper {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 60px;
+        align-items: center;
+      }
+      .hero-content {
+        flex: 1.1;
+      }
+      .hero-image {
+        flex: 0.9;
+      }
+
+      @media (max-width: 768px) {
+        .hero-wrapper {
+          flex-direction: column;
+          gap: 40px;
+        }
+        .hero-content {
+          order: 1;
+          width: 100%;
+        }
+        .hero-image {
+          order: 2;
+          width: 100%;
+        }
+      }
+
+      .hero-image img {
+        width: 100%;
+        border-radius: 32px;
+        box-shadow: var(--shadow-xl);
+        transition: var(--transition);
+        aspect-ratio: 4/3;
+        object-fit: cover;
+      }
+      .hero-image:hover img {
+        transform: scale(1.01);
+      }
+
+      .hero-badge {
+        display: inline-block;
+        padding: 7px 18px;
+        border-radius: 100px;
+        font-size: 12px;
+        font-weight: 600;
+        margin-bottom: 24px;
+        color: var(--color-text-secondary);
+        background: var(--color-surface-alt);
+        letter-spacing: 0.5px;
+        text-transform: uppercase;
+      }
+
+      .hero-content h1 {
+        margin-bottom: 20px;
+      }
+
+      .hero-content .hero-text {
+        font-size: 17px;
+        margin-bottom: 32px;
+        max-width: 440px;
+      }
+
+      .hero-buttons {
+        display: flex;
+        gap: 14px;
+        flex-wrap: wrap;
+      }
+
+      /* ================================================================
+       PET CAROUSEL
+       ================================================================ */
+      .carousel-section {
+        padding: 50px 0;
+        background: var(--color-surface-alt);
+      }
+      .carousel-container {
+        position: relative;
+        overflow: hidden;
+        border-radius: 28px;
+        box-shadow: var(--shadow-md);
+      }
+      .carousel-track {
+        display: flex;
+        transition: transform 0.6s cubic-bezier(0.25, 0.8, 0.25, 1);
+      }
+      .carousel-slide {
+        min-width: 100%;
+        position: relative;
+      }
+      .carousel-slide img {
+        width: 100%;
+        height: 420px;
+        object-fit: cover;
+        display: block;
+      }
+      @media (max-width: 768px) {
+        .carousel-slide img {
+          height: 280px;
+        }
+      }
+
+      .carousel-caption {
+        position: absolute;
+        bottom: 0;
+        left: 0;
+        right: 0;
+        padding: 48px 40px 32px;
+        background: linear-gradient(transparent, rgba(0, 0, 0, 0.7));
+        color: white;
+        text-align: left;
+      }
+      .carousel-caption h3 {
+        color: white;
+        font-size: 24px;
+        margin-bottom: 6px;
+        font-family: 'Playfair Display', Georgia, serif;
+        font-weight: 600;
+      }
+      .carousel-caption p {
+        color: rgba(255, 255, 255, 0.85);
+        font-size: 14px;
+        max-width: 400px;
+      }
+
+      .carousel-dots {
+        display: flex;
+        gap: 10px;
+        justify-content: center;
+        margin-top: 20px;
+      }
+      .carousel-dot {
+        width: 10px;
+        height: 10px;
+        border-radius: 50%;
+        background: var(--color-border);
+        border: none;
+        cursor: pointer;
+        transition: var(--transition);
+        padding: 0;
+      }
+      .carousel-dot.active {
+        background: var(--color-whatsapp);
+        width: 28px;
+        border-radius: 6px;
+      }
+
+      /* ================================================================
+       STATS SECTION
+       ================================================================ */
+      .stats-section {
+        padding: 70px 0;
+      }
+      .stats-grid {
+        display: grid;
+        grid-template-columns: repeat(3, 1fr);
+        gap: 28px;
+        text-align: center;
+      }
+      @media (max-width: 768px) {
+        .stats-grid {
+          grid-template-columns: 1fr;
+          gap: 20px;
+        }
+      }
+      .stat-card {
+        background: var(--color-card);
+        padding: 44px 28px;
+        border-radius: 28px;
+        box-shadow: var(--shadow-sm);
+        transition: var(--transition);
+        border: 0.5px solid var(--color-border);
+      }
+      .stat-card:hover {
+        transform: translateY(-6px);
+        box-shadow: var(--shadow-lg);
+      }
+      .stat-icon {
+        font-size: 44px;
+        margin-bottom: 16px;
+        display: inline-block;
+      }
+      .stat-card h3 {
+        font-size: 42px;
+        margin-bottom: 6px;
+        font-weight: 800;
+      }
+      .stat-card p {
+        font-size: 14px;
+      }
+
+      /* ================================================================
+       FEATURES SECTION
+       ================================================================ */
+      .features-section {
+        padding: 70px 0;
+      }
+      .section-header {
+        text-align: center;
+        margin-bottom: 48px;
+      }
+      .section-badge {
+        display: inline-block;
+        padding: 6px 16px;
+        border-radius: 100px;
+        font-size: 11px;
+        font-weight: 600;
+        margin-bottom: 14px;
+        color: var(--color-text-tertiary);
+        background: var(--color-surface-alt);
+        text-transform: uppercase;
+        letter-spacing: 1px;
+      }
+      .section-header h2 {
+        font-family: 'Playfair Display', Georgia, serif;
+        font-weight: 600;
+        font-style: italic;
+      }
+      .section-header p {
+        max-width: 460px;
+        margin: 10px auto 0;
+        font-size: 15px;
+      }
+      .features-grid {
+        display: grid;
+        grid-template-columns: repeat(4, 1fr);
+        gap: 24px;
+      }
+      @media (max-width: 1024px) {
+        .features-grid {
+          grid-template-columns: repeat(2, 1fr);
+        }
+      }
+      @media (max-width: 640px) {
+        .features-grid {
+          grid-template-columns: 1fr;
+        }
+      }
+      .feature-card {
+        background: var(--color-card);
+        border-radius: 24px;
+        padding: 32px 24px;
+        text-align: center;
+        transition: var(--transition);
+        border: 0.5px solid var(--color-border);
+      }
+      .feature-card:hover {
+        transform: translateY(-5px);
+        box-shadow: var(--shadow-md);
+      }
+      .feature-icon {
+        font-size: 40px;
+        margin-bottom: 16px;
+        display: inline-block;
+      }
+      .feature-card h4 {
+        margin-bottom: 8px;
+        font-size: 17px;
+      }
+      .feature-card p {
+        font-size: 13px;
+      }
+
+      /* ================================================================
+       PRODUCTS SECTION
+       ================================================================ */
+      .products-section {
+        padding: 70px 0;
+      }
+      .filter-buttons {
+        display: flex;
+        gap: 10px;
+        flex-wrap: wrap;
+        margin-bottom: 36px;
+        justify-content: center;
+      }
+      .filter-btn {
+        padding: 9px 24px;
+        border-radius: 100px;
+        border: 1.5px solid var(--color-border);
+        background: var(--color-card);
+        color: var(--color-text);
+        cursor: pointer;
+        transition: var(--transition);
+        font-weight: 500;
+        font-size: 13px;
+        font-family: 'Inter', sans-serif;
+      }
+      .filter-btn.active,
+      .filter-btn:hover {
+        background: var(--color-text);
+        color: var(--color-inverse);
+        border-color: var(--color-text);
+      }
+      .products-grid {
+        display: grid;
+        grid-template-columns: repeat(4, 1fr);
+        gap: 24px;
+      }
+      @media (max-width: 1024px) {
+        .products-grid {
+          grid-template-columns: repeat(2, 1fr);
+        }
+      }
+      @media (max-width: 640px) {
+        .products-grid {
+          grid-template-columns: 1fr;
+        }
+      }
+      .product-card {
+        background: var(--color-card);
+        border-radius: 22px;
+        overflow: hidden;
+        transition: var(--transition);
+        border: 0.5px solid var(--color-border);
+        display: flex;
+        flex-direction: column;
+      }
+      .product-card:hover {
+        transform: translateY(-6px);
+        box-shadow: var(--shadow-lg);
+      }
+      .product-img {
+        aspect-ratio: 4/3;
+        overflow: hidden;
+        background: var(--color-surface-alt);
+      }
+      .product-img img {
+        width: 100%;
+        height: 100%;
+        object-fit: cover;
+        transition: transform 0.6s ease;
+      }
+      .product-card:hover .product-img img {
+        transform: scale(1.05);
+      }
+      .product-body {
+        padding: 18px;
+        flex: 1;
+        display: flex;
+        flex-direction: column;
+      }
+      .product-body h4 {
+        font-size: 16px;
+        margin-bottom: 4px;
+      }
+      .product-price {
+        font-weight: 700;
+        font-size: 19px;
+        margin: 8px 0 14px;
+      }
+      .product-badge {
+        display: inline-block;
+        padding: 3px 10px;
+        border-radius: 20px;
+        font-size: 10px;
+        font-weight: 600;
+        margin-bottom: 8px;
+        background: var(--color-surface-alt);
+        color: var(--color-text-secondary);
+        text-transform: uppercase;
+        letter-spacing: 0.5px;
+      }
+      .btn-add-cart {
+        width: 100%;
+        padding: 12px;
+        border-radius: 100px;
+        background: var(--color-accent);
+        color: var(--color-inverse);
+        border: none;
+        font-weight: 600;
+        cursor: pointer;
+        transition: var(--transition);
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        gap: 7px;
+        margin-top: auto;
+        font-family: 'Inter', sans-serif;
+        font-size: 14px;
+      }
+      .btn-add-cart:hover {
+        opacity: 0.9;
+        transform: scale(1.02);
+      }
+      .btn-add-cart.in-cart {
+        background: var(--color-whatsapp);
+      }
+
+      /* ================================================================
+       TESTIMONIAL SECTION
+       ================================================================ */
+      .testimonial-section {
+        padding: 70px 0;
+      }
+      .testimonial-card {
+        background: var(--color-surface-alt);
+        border-radius: 36px;
+        padding: 56px 48px;
+        display: flex;
+        flex-wrap: wrap;
+        gap: 48px;
+        align-items: center;
+      }
+      @media (max-width: 768px) {
+        .testimonial-card {
+          flex-direction: column;
+          padding: 36px 24px;
+          gap: 32px;
+        }
+      }
+      .testimonial-content {
+        flex: 1;
+      }
+      .testimonial-content .quote-icon {
+        font-size: 48px;
+        color: var(--color-text-tertiary);
+        margin-bottom: 20px;
+        display: block;
+        opacity: 0.5;
+      }
+      .testimonial-content blockquote {
+        font-size: 24px;
+        font-weight: 500;
+        line-height: 1.4;
+        margin-bottom: 20px;
+        color: var(--color-text);
+        font-family: 'Playfair Display', Georgia, serif;
+        font-style: italic;
+      }
+      @media (max-width: 768px) {
+        .testimonial-content blockquote {
+          font-size: 20px;
+        }
+      }
+      .testimonial-content .author {
+        font-weight: 600;
+      }
+      .testimonial-content .author-role {
+        font-size: 13px;
+        color: var(--color-text-tertiary);
+        margin-top: 2px;
+      }
+      .stars {
+        color: var(--color-star);
+        font-size: 16px;
+        margin-top: 10px;
+        letter-spacing: 2px;
+      }
+      .testimonial-image {
+        flex: 0.8;
+      }
+      .testimonial-image img {
+        width: 100%;
+        border-radius: 28px;
+        box-shadow: var(--shadow-lg);
+        aspect-ratio: 4/3;
+        object-fit: cover;
+      }
+
+      /* ================================================================
+       CTA BANNER
+       ================================================================ */
+      .cta-banner {
+        background: linear-gradient(135deg, #1a1a2e 0%, #2d2d44 100%);
+        border-radius: 36px;
+        padding: 56px 40px;
+        text-align: center;
+        margin: 50px 0;
+      }
+      @media (max-width: 768px) {
+        .cta-banner {
+          padding: 40px 24px;
+        }
+      }
+      .cta-banner h2 {
+        color: white;
+        margin-bottom: 12px;
+      }
+      .cta-banner p {
+        color: #a0a0b0;
+        margin-bottom: 28px;
+        font-size: 16px;
+      }
+
+      /* ================================================================
+       NEWSLETTER SECTION
+       ================================================================ */
+      .newsletter-section {
+        padding: 50px 0;
+      }
+      .newsletter-box {
+        background: var(--color-surface-alt);
+        border-radius: 36px;
+        padding: 56px 40px;
+        text-align: center;
+      }
+      @media (max-width: 768px) {
+        .newsletter-box {
+          padding: 40px 24px;
+        }
+      }
+      .newsletter-box .nl-icon {
+        font-size: 44px;
+        color: var(--color-text-tertiary);
+        margin-bottom: 16px;
+        display: block;
+      }
+      .newsletter-form {
+        display: flex;
+        gap: 12px;
+        max-width: 440px;
+        margin: 28px auto 0;
+        flex-wrap: wrap;
+        justify-content: center;
+      }
+      .newsletter-form input {
+        flex: 1;
+        min-width: 220px;
+        padding: 14px 22px;
+        border: 1.5px solid var(--color-border);
+        border-radius: 100px;
+        background: var(--color-card);
+        color: var(--color-text);
+        font-size: 15px;
+        font-family: 'Inter', sans-serif;
+        outline: none;
+      }
+      .newsletter-form input:focus {
+        border-color: var(--color-whatsapp);
+      }
+
+      /* ================================================================
+       FOOTER
+       ================================================================ */
+      .premium-footer {
+        background: linear-gradient(135deg, #09090e 0%, #111118 100%);
+        color: #e8e8ed;
+        padding: 56px 0 28px;
+        margin-top: 60px;
+        position: relative;
+        overflow: hidden;
+      }
+      .premium-footer::before {
+        content: '';
+        position: absolute;
+        top: 0;
+        left: 0;
+        right: 0;
+        height: 3px;
+        background: linear-gradient(
+          90deg,
+          var(--color-whatsapp),
+          #ff6b6b,
+          var(--color-whatsapp)
+        );
+        background-size: 200% 100%;
+        animation: gradientMove 3s ease infinite;
+      }
+      @keyframes gradientMove {
+        0%,
+        100% {
+          background-position: 0% 50%;
+        }
+        50% {
+          background-position: 100% 50%;
+        }
+      }
+
+      .footer-grid {
+        display: grid;
+        grid-template-columns: 1.6fr 1fr 1fr 1.1fr;
+        gap: 40px;
+      }
+      @media (max-width: 1024px) {
+        .footer-grid {
+          grid-template-columns: repeat(2, 1fr);
+        }
+      }
+      @media (max-width: 640px) {
+        .footer-grid {
+          grid-template-columns: 1fr;
+          text-align: center;
+        }
+      }
+
+      .footer-brand .footer-logo {
+        font-size: 26px;
+        font-weight: 800;
+        background: linear-gradient(135deg, #fff, #a8a8c8);
+        -webkit-background-clip: text;
+        background-clip: text;
+        color: transparent;
+        margin-bottom: 16px;
+        display: inline-block;
+      }
+      .footer-brand p {
+        color: #a0a0b0;
+        margin-bottom: 20px;
+        font-size: 14px;
+        line-height: 1.7;
+      }
+
+      .footer-social {
+        display: flex;
+        gap: 14px;
+      }
+      @media (max-width: 640px) {
+        .footer-social {
+          justify-content: center;
+        }
+      }
+      .footer-social a {
+        width: 40px;
+        height: 40px;
+        background: rgba(255, 255, 255, 0.04);
+        border-radius: 50%;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        color: #a0a0b0;
+        font-size: 18px;
+        transition: var(--transition);
+        text-decoration: none;
+      }
+      .footer-social a:hover {
+        background: var(--color-whatsapp);
+        color: white;
+        transform: translateY(-3px);
+      }
+
+      .footer-col h4 {
+        color: white;
+        font-size: 16px;
+        margin-bottom: 18px;
+        font-weight: 600;
+        letter-spacing: -0.01em;
+      }
+      .footer-col ul {
+        list-style: none;
+        padding: 0;
+      }
+      .footer-col ul li {
+        margin-bottom: 11px;
+      }
+      .footer-col ul li a {
+        color: #9090a0;
+        text-decoration: none;
+        transition: var(--transition);
+        font-size: 13px;
+      }
+      .footer-col ul li a:hover {
+        color: white;
+        padding-left: 4px;
+      }
+
+      .footer-col.footer-newsletter p {
+        color: #a0a0b0;
+        margin-bottom: 16px;
+        font-size: 13px;
+      }
+      .footer-col.footer-newsletter form {
+        display: flex;
+        gap: 8px;
+        flex-wrap: wrap;
+      }
+      .footer-col.footer-newsletter input {
+        flex: 1;
+        min-width: 160px;
+        padding: 11px 14px;
+        border: 1px solid rgba(255, 255, 255, 0.08);
+        border-radius: 100px;
+        background: rgba(255, 255, 255, 0.04);
+        color: white;
+        font-size: 13px;
+        font-family: 'Inter', sans-serif;
+        outline: none;
+      }
+      .footer-col.footer-newsletter input::placeholder {
+        color: #606070;
+      }
+      .footer-col.footer-newsletter button {
+        padding: 11px 18px;
+        background: var(--color-whatsapp);
+        border: none;
+        border-radius: 100px;
+        color: white;
+        font-weight: 600;
+        cursor: pointer;
+        transition: var(--transition);
+        font-family: 'Inter', sans-serif;
+        font-size: 13px;
+      }
+      .footer-col.footer-newsletter button:hover {
+        transform: scale(1.03);
+        filter: brightness(1.05);
+      }
+
+      .footer-bottom {
+        text-align: center;
+        padding-top: 36px;
+        margin-top: 36px;
+        border-top: 0.5px solid rgba(255, 255, 255, 0.06);
+      }
+      .footer-bottom p {
+        color: #707080;
+        font-size: 12px;
+      }
+
+      /* ================================================================
+       ANIMATIONS
+       ================================================================ */
+      .fade-up {
+        opacity: 0;
+        transform: translateY(30px);
+        transition: opacity 0.65s ease, transform 0.65s ease;
+      }
+      .fade-up.revealed {
+        opacity: 1;
+        transform: translateY(0);
+      }
+
+      @keyframes slideUpNotif {
+        from {
+          opacity: 0;
+          transform: translate(-50%, 14px);
+        }
+        to {
+          opacity: 1;
+          transform: translate(-50%, 0);
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <!-- ================================================================
+       SKIP TO CONTENT
+       ================================================================ -->
+    <a href="#main-content" class="skip-link">Skip to main content</a>
+
+    <!-- ================================================================
+       PRELOADER
+       ================================================================ -->
+    <div id="preloader" class="preloader" aria-label="Loading" role="status">
+      <div class="preloader-circle">
+        <i class="fas fa-paw" style="color: white; font-size: 22px"></i>
+      </div>
+      <div class="preloader-progress">
+        <div class="preloader-progress-bar" id="preloaderBar"></div>
+      </div>
+      <span class="preloader-text" id="preloaderText"
+        >Fetching pawsome things...</span
+      >
+    </div>
+
+    <!-- ================================================================
+       NAVBAR
+       ================================================================ -->
+    <nav class="navbar" aria-label="Main navigation">
+      <a href="index.html" class="logo">KINDRED</a>
+
+      <button class="hamburger" aria-label="Open menu" aria-expanded="false">
+        <i class="fas fa-bars"></i>
+      </button>
+
+      <div class="nav-links">
+        <a href="index.html" class="active">Home</a>
+        <a href="shop.html">Shop</a>
+        <a href="journal.html">Journal</a>
+        <a href="about.html">About</a>
+        <a href="contact.html">Contact</a>
+      </div>
+
+      <div style="display: flex; gap: 8px; align-items: center">
+        <!-- SEARCH ICON - LINKS TO SEARCH RESULTS PAGE -->
+        <a
+          href="search-results.html"
+          class="icon-btn"
+          aria-label="Search products"
+        >
+          <i class="fas fa-search"></i>
+        </a>
+        <button class="icon-btn" id="themeToggle" aria-label="Toggle dark mode">
+          <i class="fas fa-moon"></i>
+        </button>
+        <button
+          class="icon-btn cart-toggle"
+          id="cartToggle"
+          aria-label="Open shopping cart"
+        >
+          <i class="fas fa-shopping-bag"></i>
+          <span class="cart-count">0</span>
+        </button>
+      </div>
+    </nav>
+
+    <!-- ================================================================
+       MOBILE MENU
+       ================================================================ -->
+    <div
+      class="mobile-nav"
+      id="mobileNav"
+      role="dialog"
+      aria-modal="true"
+      aria-label="Mobile menu"
+    >
+      <button class="close-menu" aria-label="Close menu">&times;</button>
+      <a href="index.html">Home</a>
+      <a href="shop.html">Shop</a>
+      <a href="journal.html">Journal</a>
+      <a href="about.html">About</a>
+      <a href="contact.html">Contact</a>
+      <a href="search-results.html"><i class="fas fa-search"></i> Search</a>
+    </div>
+
+    <div class="overlay" id="overlay"></div>
+
+    <!-- ================================================================
+       CART OVERLAY
+       ================================================================ -->
+    <div
+      id="cartOverlay"
+      class="cart-overlay"
+      role="dialog"
+      aria-modal="true"
+      aria-label="Shopping cart"
+    >
+      <div class="cart-header">
+        <h3>Your Cart</h3>
+        <button class="close-cart" aria-label="Close cart">&times;</button>
+      </div>
+      <div class="cart-items"></div>
+      <div class="cart-footer">
+        <div
+          style="
+            display: flex;
+            justify-content: space-between;
+            margin-bottom: 14px;
+          "
+        >
+          <span style="color: var(--color-text-secondary); font-size: 14px"
+            >Subtotal</span
+          >
+          <strong class="cart-total" style="font-size: 18px">$0</strong>
+        </div>
+        <p
+          style="
+            font-size: 11px;
+            color: var(--color-text-tertiary);
+            margin-bottom: 12px;
+            text-align: center;
+          "
+        >
+          Shipping calculated at checkout
+        </p>
+        <button class="btn-whatsapp" id="whatsappCheckoutBtn">
+          <i class="fab fa-whatsapp"></i> Checkout via WhatsApp
+        </button>
+      </div>
+    </div>
+
+    <!-- ================================================================
+       BACK TO TOP
+       ================================================================ -->
+    <button class="back-to-top" id="backToTop" aria-label="Back to top">
+      <i class="fas fa-arrow-up"></i>
+    </button>
+
+    <!-- ================================================================
+       MAIN CONTENT
+       ================================================================ -->
+    <main id="main-content">
+      <!-- HERO SECTION -->
+      <section class="hero-section">
+        <div class="container">
+          <div class="hero-wrapper">
+            <div class="hero-content fade-up">
+              <div class="hero-badge">✦ Minimal • Sustainable • Design ✦</div>
+              <h1>Essentials for<br />the modern cat</h1>
+              <p class="hero-text">
+                Thoughtfully crafted, sustainably made. Elevate everyday moments
+                with your feline companion.
+              </p>
+              <div class="hero-buttons">
+                <a href="shop.html" class="btn-primary"
+                  >Shop collection <i class="fas fa-arrow-right"></i
+                ></a>
+                <a href="about.html" class="btn-outline"
+                  >Our story <i class="fas fa-heart"></i
+                ></a>
+              </div>
+            </div>
+
+            <div class="hero-image fade-up">
+              <img
+                src="https://images.pexels.com/photos/1741205/pexels-photo-1741205.jpeg?auto=compress&cs=tinysrgb&w=700"
+                alt="Beautiful grey cat resting on a soft bed"
+                loading="eager"
+                width="600"
+                height="450"
+              />
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- PET CAROUSEL SECTION -->
+      <section class="carousel-section">
+        <div class="container">
+          <div class="carousel-container fade-up" id="petCarousel">
+            <div class="carousel-track" id="carouselTrack">
+              <div class="carousel-slide">
+                <img
+                  src="https://images.pexels.com/photos/1741205/pexels-photo-1741205.jpeg?auto=compress&cs=tinysrgb&w=1200"
+                  alt="Grey cat relaxing on a cozy bed"
+                  loading="lazy"
+                  width="1200"
+                  height="420"
+                />
+                <div class="carousel-caption">
+                  <h3>Designed for felines</h3>
+                  <p>Products that respect your cat's natural instincts</p>
+                </div>
+              </div>
+
+              <div class="carousel-slide">
+                <img
+                  src="https://images.pexels.com/photos/45201/pexels-photo-45201.jpeg?auto=compress&cs=tinysrgb&w=1200"
+                  alt="White cat looking curious"
+                  loading="lazy"
+                  width="1200"
+                  height="420"
+                />
+                <div class="carousel-caption">
+                  <h3>Playful by nature</h3>
+                  <p>Toys that stimulate mind and body</p>
+                </div>
+              </div>
+
+              <div class="carousel-slide">
+                <img
+                  src="https://images.pexels.com/photos/104827/pexels-photo-104827.jpeg?auto=compress&cs=tinysrgb&w=1200"
+                  alt="Close-up of beautiful cat face"
+                  loading="lazy"
+                  width="1200"
+                  height="420"
+                />
+                <div class="carousel-caption">
+                  <h3>Beautiful companions</h3>
+                  <p>Products as elegant as your cat</p>
+                </div>
+              </div>
+
+              <div class="carousel-slide">
+                <img
+                  src="https://images.pexels.com/photos/4588065/pexels-photo-4588065.jpeg?auto=compress&cs=tinysrgb&w=1200"
+                  alt="Pet parent cuddling with their dog"
+                  loading="lazy"
+                  width="1200"
+                  height="420"
+                />
+                <div class="carousel-caption">
+                  <h3>For every companion</h3>
+                  <p>Premium essentials for dogs too</p>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="carousel-dots" id="carouselDots"></div>
+        </div>
+      </section>
+
+      <!-- STATS SECTION -->
+      <section class="stats-section">
+        <div class="container">
+          <div class="stats-grid">
+            <div class="stat-card fade-up">
+              <div class="stat-icon"><i class="fas fa-leaf"></i></div>
+              <h3>100%</h3>
+              <p>Compostable packaging</p>
+            </div>
+
+            <div class="stat-card fade-up">
+              <div class="stat-icon"><i class="fas fa-heartbeat"></i></div>
+              <h3>1%</h3>
+              <p>Donated to shelter programs</p>
+            </div>
+
+            <div class="stat-card fade-up">
+              <div class="stat-icon"><i class="fas fa-globe"></i></div>
+              <h3>Carbon neutral</h3>
+              <p>Since 2024</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- FEATURES SECTION -->
+      <section class="features-section">
+        <div class="container">
+          <div class="section-header fade-up">
+            <div class="section-badge">Why Kindred</div>
+            <h2>Designed with purpose</h2>
+            <p>
+              Every product is crafted with intention — for your pet and the
+              planet
+            </p>
+          </div>
+
+          <div class="features-grid">
+            <div class="feature-card fade-up">
+              <span class="feature-icon">🐾</span>
+              <h4>Vet Approved</h4>
+              <p>Developed with animal health experts</p>
+            </div>
+
+            <div class="feature-card fade-up">
+              <span class="feature-icon">🌿</span>
+              <h4>Eco-Friendly</h4>
+              <p>Zero waste, fully recyclable materials</p>
+            </div>
+
+            <div class="feature-card fade-up">
+              <span class="feature-icon">🚚</span>
+              <h4>Free Shipping</h4>
+              <p>On all orders over $45</p>
+            </div>
+
+            <div class="feature-card fade-up">
+              <span class="feature-icon">💝</span>
+              <h4>Giving Back</h4>
+              <p>1% of every purchase to animal shelters</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- PRODUCTS SECTION -->
+      <section class="products-section">
+        <div class="container">
+          <div class="section-header fade-up">
+            <div class="section-badge">Bestsellers</div>
+            <h2>Most loved essentials</h2>
+            <p>Curated with care for your furry family</p>
+          </div>
+
+          <div class="filter-buttons fade-up">
+            <button class="filter-btn active" data-filter="all">All</button>
+            <button class="filter-btn" data-filter="cat">🐈 Cats</button>
+            <button class="filter-btn" data-filter="dog">🐕 Dogs</button>
+            <button class="filter-btn" data-filter="accessories">
+              ✨ Accessories
+            </button>
+          </div>
+
+          <div class="products-grid fade-up" id="featuredProducts"></div>
+
+          <div style="text-align: center; margin-top: 44px">
+            <a href="shop.html" class="btn-primary"
+              >View all products <i class="fas fa-arrow-right"></i
+            ></a>
+          </div>
+        </div>
+      </section>
+
+      <!-- TESTIMONIAL SECTION -->
+      <section class="testimonial-section">
+        <div class="container">
+          <div class="testimonial-card fade-up">
+            <div class="testimonial-content">
+              <i class="fas fa-quote-left quote-icon"></i>
+              <blockquote>
+                "Kindred has completely changed how I shop for my cat. The
+                quality is unmatched and their sustainability mission makes me
+                proud to be a customer."
+              </blockquote>
+              <div class="author">Riley Cooper</div>
+              <div class="author-role">Cat parent to Milo & Luna</div>
+              <div class="stars">★★★★★</div>
+            </div>
+
+            <div class="testimonial-image">
+              <img
+                src="https://images.pexels.com/photos/4588065/pexels-photo-4588065.jpeg?auto=compress&cs=tinysrgb&w=600"
+                alt="Happy pet parent cuddling their companion"
+                loading="lazy"
+                width="500"
+                height="375"
+              />
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- CTA BANNER SECTION -->
+      <section>
+        <div class="container">
+          <div class="cta-banner fade-up">
+            <i
+              class="fas fa-tree"
+              style="
+                font-size: 44px;
+                margin-bottom: 20px;
+                display: block;
+                color: var(--color-whatsapp);
+              "
+            ></i>
+            <h2>Every purchase gives back</h2>
+            <p>
+              1% of every order supports animal rescue and welfare initiatives
+              worldwide
+            </p>
+            <a
+              href="about.html"
+              class="btn-primary"
+              style="background: white; color: #1d1d1f"
+            >
+              Learn more <i class="fas fa-heart"></i>
+            </a>
+          </div>
+        </div>
+      </section>
+
+      <!-- NEWSLETTER SECTION -->
+      <section class="newsletter-section">
+        <div class="container">
+          <div class="newsletter-box fade-up">
+            <i class="fas fa-envelope nl-icon"></i>
+            <h3>The Kindred Post</h3>
+            <p>
+              Insider access, product drops & pet care stories — delivered with
+              love
+            </p>
+            <form class="newsletter-form" id="newsletterForm" novalidate>
+              <input
+                type="email"
+                id="newsletterEmail"
+                placeholder="your@email.com"
+                required
+                aria-label="Email address"
+              />
+              <button type="submit" class="btn-primary">Subscribe</button>
+            </form>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <!-- ================================================================
+       FOOTER
+       ================================================================ -->
+    <footer class="premium-footer">
+      <div class="container">
+        <div class="footer-grid">
+          <div class="footer-brand">
+            <span class="footer-logo">KINDRED</span>
+            <p>
+              Premium pet essentials for the discerning pet parent. Thoughtfully
+              crafted, sustainably made — for pets and the planet.
+            </p>
+            <div class="footer-social">
+              <a href="#" aria-label="Instagram"
+                ><i class="fab fa-instagram"></i
+              ></a>
+              <a href="#" aria-label="Twitter"
+                ><i class="fab fa-twitter"></i
+              ></a>
+              <a href="#" aria-label="TikTok"><i class="fab fa-tiktok"></i></a>
+              <a href="#" aria-label="Pinterest"
+                ><i class="fab fa-pinterest"></i
+              ></a>
+            </div>
+          </div>
+
+          <div class="footer-col">
+            <h4>Explore</h4>
+            <ul>
+              <li><a href="shop.html">Shop all products</a></li>
+              <li><a href="shop.html">For cats</a></li>
+              <li><a href="shop.html">For dogs</a></li>
+              <li><a href="journal.html">The Journal</a></li>
+            </ul>
+          </div>
+
+          <div class="footer-col">
+            <h4>Support</h4>
+            <ul>
+              <li><a href="contact.html">Contact us</a></li>
+              <li><a href="#">Shipping information</a></li>
+              <li><a href="#">Returns & exchanges</a></li>
+              <li><a href="#">Frequently asked questions</a></li>
+            </ul>
+          </div>
+
+          <div class="footer-col footer-newsletter">
+            <h4>Stay updated</h4>
+            <p>Get 15% off your first order</p>
+            <form id="footerNewsletter" novalidate>
+              <input
+                type="email"
+                placeholder="Email address"
+                aria-label="Email address"
+                required
+              />
+              <button type="submit"><i class="fas fa-arrow-right"></i></button>
+            </form>
+          </div>
+        </div>
+
+        <div class="footer-bottom">
+          <p>
+            © <span id="footerYear"></span> Kindred — Designed with
+            <i class="fas fa-heart" style="color: #e63946"></i> for pets and the
+            planet.
+          </p>
+        </div>
+      </div>
+    </footer>
+
+    <!-- ================================================================
+       JAVASCRIPT
+       ================================================================ -->
+    <script>
+      ;(function () {
+        // ================================================================
+        // DYNAMIC FOOTER YEAR
+        // ================================================================
+        var yearEl = document.getElementById('footerYear')
+        if (yearEl) {
+          var currentYear = new Date().getFullYear()
+          yearEl.textContent = '2020–' + currentYear
+        }
+
+        // ================================================================
+        // PRODUCT DATA - ALL VERIFIED WORKING IMAGES
+        // ================================================================
+        var products = [
+          {
+            id: 'p1',
+            name: 'Horizon Leather Leash',
+            price: 68,
+            category: 'dog',
+            image:
+              'https://images.pexels.com/photos/4599473/pexels-photo-4599473.jpeg?auto=compress&cs=tinysrgb&w=400',
+            badge: 'Best seller'
+          },
+          {
+            id: 'p2',
+            name: 'Minimalist Slow Feeder',
+            price: 42,
+            category: 'dog',
+            image:
+              'https://images.pexels.com/photos/5952350/pexels-photo-5952350.jpeg?auto=compress&cs=tinysrgb&w=400',
+            badge: 'Eco ceramic'
+          },
+          {
+            id: 'p5',
+            name: 'Luxury Catnip Mouse',
+            price: 12,
+            category: 'cat',
+            image:
+              'https://images.pexels.com/photos/127028/pexels-photo-127028.jpeg?auto=compress&cs=tinysrgb&w=400',
+            badge: 'Organic catnip'
+          },
+          {
+            id: 'p6',
+            name: 'Modern Cat Tree',
+            price: 89,
+            category: 'cat',
+            image:
+              'https://images.pexels.com/photos/7331150/pexels-photo-7331150.jpeg?auto=compress&cs=tinysrgb&w=400',
+            badge: 'Sisal material'
+          },
+          {
+            id: 'p3',
+            name: 'CloudLoft Dog Bed',
+            price: 129,
+            category: 'dog',
+            image:
+              'https://images.pexels.com/photos/5551149/pexels-photo-5551149.jpeg?auto=compress&cs=tinysrgb&w=400',
+            badge: 'Memory foam'
+          },
+          {
+            id: 'p7',
+            name: 'Ceramic Bowl Set',
+            price: 34,
+            category: 'accessories',
+            image:
+              'https://images.pexels.com/photos/6856801/pexels-photo-6856801.jpeg?auto=compress&cs=tinysrgb&w=400',
+            badge: 'Dishwasher safe'
+          },
+          {
+            id: 'p8',
+            name: 'Travel Backpack',
+            price: 79,
+            category: 'accessories',
+            image:
+              'https://images.pexels.com/photos/6795054/pexels-photo-6795054.jpeg?auto=compress&cs=tinysrgb&w=400',
+            badge: 'Ventilated'
+          },
+          {
+            id: 'p14',
+            name: 'Window Hammock Seat',
+            price: 35,
+            category: 'cat',
+            image:
+              'https://images.pexels.com/photos/6579070/pexels-photo-6579070.jpeg?auto=compress&cs=tinysrgb&w=400',
+            badge: 'Space saver'
+          }
+        ]
+
+        // ================================================================
+        // STATE
+        // ================================================================
+        var cart = JSON.parse(localStorage.getItem('kindredCart')) || []
+        var currentFilter = 'all'
+        var carouselInterval
+
+        // ================================================================
+        // PRELOADER SYSTEM
+        // ================================================================
+        function initPreloader() {
+          var preloader = document.getElementById('preloader')
+          var progressBar = document.getElementById('preloaderBar')
+          var progressText = document.getElementById('preloaderText')
+
+          if (!preloader) return
+
+          var MIN_DISPLAY_TIME = 800
+          var startTime = Date.now()
+          var simulatedProgress = 0
+
+          var progressInterval = setInterval(function () {
+            simulatedProgress += Math.random() * 15
+            if (simulatedProgress > 90) simulatedProgress = 90
+            if (progressBar)
+              progressBar.style.width = Math.round(simulatedProgress) + '%'
+
+            var messages = [
+              'Fetching pawsome things...',
+              'Fluffing pillows...',
+              'Treats incoming...',
+              'Almost ready...'
+            ]
+            if (progressText) {
+              progressText.textContent =
+                messages[Math.floor(simulatedProgress / 25)] || messages[0]
+            }
+          }, 200)
+
+          function hidePreloader() {
+            clearInterval(progressInterval)
+
+            if (progressBar) progressBar.style.width = '100%'
+            if (progressText) progressText.textContent = 'Welcome to Kindred!'
+
+            var elapsed = Date.now() - startTime
+            var remaining = Math.max(0, MIN_DISPLAY_TIME - elapsed)
+
+            setTimeout(function () {
+              preloader.classList.add('fade-out')
+
+              function handleTransitionEnd() {
+                preloader.remove()
+                preloader.removeEventListener(
+                  'transitionend',
+                  handleTransitionEnd
+                )
+              }
+
+              preloader.addEventListener('transitionend', handleTransitionEnd, {
+                once: true
+              })
+
+              // Fallback removal in case transitionend doesn't fire
+              setTimeout(function () {
+                if (preloader.parentNode) {
+                  preloader.remove()
+                }
+              }, 600)
+            }, remaining)
+          }
+
+          if (document.readyState === 'complete') {
+            hidePreloader()
+          } else {
+            window.addEventListener('load', hidePreloader, { once: true })
+          }
+        }
+
+        // ================================================================
+        // CAROUSEL SYSTEM
+        // ================================================================
+        function initCarousel() {
+          var track = document.getElementById('carouselTrack')
+          var dotsContainer = document.getElementById('carouselDots')
+
+          if (!track || !dotsContainer) return
+
+          var slides = track.querySelectorAll('.carousel-slide')
+          var totalSlides = slides.length
+          var currentSlide = 0
+
+          // Create dots
+          dotsContainer.innerHTML = ''
+          for (var i = 0; i < totalSlides; i++) {
+            var dot = document.createElement('button')
+            dot.className = 'carousel-dot' + (i === 0 ? ' active' : '')
+            dot.setAttribute('aria-label', 'Go to slide ' + (i + 1))
+            dot.addEventListener(
+              'click',
+              (function (index) {
+                return function () {
+                  goToSlide(index)
+                }
+              })(i)
+            )
+            dotsContainer.appendChild(dot)
+          }
+
+          var dots = dotsContainer.querySelectorAll('.carousel-dot')
+
+          function goToSlide(index) {
+            currentSlide = index
+            track.style.transform = 'translateX(-' + currentSlide * 100 + '%)'
+
+            dots.forEach(function (d, i) {
+              if (i === currentSlide) {
+                d.classList.add('active')
+              } else {
+                d.classList.remove('active')
+              }
+            })
+          }
+
+          function nextSlide() {
+            currentSlide = (currentSlide + 1) % totalSlides
+            goToSlide(currentSlide)
+          }
+
+          function startAutoPlay() {
+            stopAutoPlay()
+            carouselInterval = setInterval(nextSlide, 4000)
+          }
+
+          function stopAutoPlay() {
+            if (carouselInterval) {
+              clearInterval(carouselInterval)
+            }
+          }
+
+          startAutoPlay()
+
+          // Pause on hover
+          var container = document.getElementById('petCarousel')
+          if (container) {
+            container.addEventListener('mouseenter', stopAutoPlay)
+            container.addEventListener('mouseleave', startAutoPlay)
+            container.addEventListener('touchstart', stopAutoPlay, {
+              passive: true
+            })
+            container.addEventListener('touchend', startAutoPlay)
+          }
+        }
+
+        // ================================================================
+        // RENDER PRODUCTS
+        // ================================================================
+        function renderProducts(filter) {
+          filter = filter || 'all'
+          var grid = document.getElementById('featuredProducts')
+          if (!grid) return
+
+          var filtered =
+            filter === 'all'
+              ? products
+              : products.filter(function (p) {
+                  return p.category === filter
+                })
+
+          grid.innerHTML = filtered
+            .map(function (p) {
+              var inCart = cart.find(function (c) {
+                return c.id === p.id
+              })
+
+              return (
+                '<div class="product-card">' +
+                '<div class="product-img">' +
+                '<img src="' +
+                p.image +
+                '" alt="' +
+                p.name +
+                '" loading="lazy" width="300" height="225">' +
+                '</div>' +
+                '<div class="product-body">' +
+                '<span class="product-badge">' +
+                p.badge +
+                '</span>' +
+                '<h4>' +
+                p.name +
+                '</h4>' +
+                '<div class="product-price">$' +
+                p.price +
+                '</div>' +
+                '<button class="btn-add-cart' +
+                (inCart ? ' in-cart' : '') +
+                '" data-id="' +
+                p.id +
+                '" data-name="' +
+                p.name +
+                '" data-price="' +
+                p.price +
+                '" data-image="' +
+                p.image +
+                '">' +
+                '<i class="fas ' +
+                (inCart ? 'fa-check' : 'fa-plus') +
+                '"></i> ' +
+                (inCart ? 'Add more' : 'Add to cart') +
+                '</button>' +
+                '</div>' +
+                '</div>'
+              )
+            })
+            .join('')
+        }
+
+        // ================================================================
+        // CART SYSTEM
+        // ================================================================
+        function saveCart() {
+          localStorage.setItem('kindredCart', JSON.stringify(cart))
+          updateCartUI()
+        }
+
+        function updateCartUI() {
+          var count = cart.reduce(function (sum, item) {
+            return sum + item.quantity
+          }, 0)
+
+          var countElements = document.querySelectorAll('.cart-count')
+          countElements.forEach(function (el) {
+            el.textContent = count
+            el.style.display = count > 0 ? 'flex' : 'none'
+          })
+
+          renderCartItems()
+        }
+
+        function renderCartItems() {
+          var container = document.querySelector('.cart-items')
+          var totalEl = document.querySelector('.cart-total')
+
+          if (!container || !totalEl) return
+
+          if (cart.length === 0) {
+            container.innerHTML =
+              '<div class="cart-empty-state">' +
+              '<i class="fas fa-shopping-bag"></i>' +
+              '<p>Your cart is empty</p>' +
+              '<p style="font-size:12px;margin-top:4px;">Time to treat your pet!</p>' +
+              '</div>'
+            totalEl.textContent = '$0'
+            return
+          }
+
+          var total = 0
+          container.innerHTML = cart
+            .map(function (item) {
+              total += item.price * item.quantity
+              return (
+                '<div class="cart-item">' +
+                '<img src="' +
+                item.image +
+                '" class="cart-item-img" alt="' +
+                item.name +
+                '">' +
+                '<div style="flex:1">' +
+                '<h4>' +
+                item.name +
+                '</h4>' +
+                '<p>$' +
+                item.price +
+                '</p>' +
+                '<div style="display:flex;gap:8px;margin-top:10px;">' +
+                '<button class="quantity-btn" data-action="decrease" data-id="' +
+                item.id +
+                '">−</button>' +
+                '<span style="font-weight:600;font-size:14px;">' +
+                item.quantity +
+                '</span>' +
+                '<button class="quantity-btn" data-action="increase" data-id="' +
+                item.id +
+                '">+</button>' +
+                '<button class="cart-item-remove" data-action="remove" data-id="' +
+                item.id +
+                '">Remove</button>' +
+                '</div>' +
+                '</div>' +
+                '</div>'
+              )
+            })
+            .join('')
+
+          totalEl.textContent = '$' + total.toFixed(2)
+        }
+
+        function addToCart(product) {
+          var existing = cart.find(function (item) {
+            return item.id === product.id
+          })
+
+          if (existing) {
+            existing.quantity++
+          } else {
+            cart.push({
+              id: product.id,
+              name: product.name,
+              price: product.price,
+              image: product.image,
+              quantity: 1
+            })
+          }
+
+          saveCart()
+          renderProducts(currentFilter)
+          showNotification(product.name + ' added to cart')
+        }
+
+        function changeItemQuantity(id, delta) {
+          var index = cart.findIndex(function (item) {
+            return item.id === id
+          })
+
+          if (index === -1) return
+
+          cart[index].quantity += delta
+          if (cart[index].quantity <= 0) {
+            cart.splice(index, 1)
+          }
+
+          saveCart()
+          renderProducts(currentFilter)
+        }
+
+        function removeItem(id) {
+          cart = cart.filter(function (item) {
+            return item.id !== id
+          })
+          saveCart()
+          renderProducts(currentFilter)
+        }
+
+        function checkoutWhatsApp() {
+          if (cart.length === 0) {
+            showNotification('Your cart is empty', 'error')
+            return
+          }
+
+          var total = 0
+          var message =
+            '🐾 KINDRED ORDER 🐾\n\n━━━━━━━━━━━━━━━━━━━━\n\n*Order Summary:*\n'
+
+          cart.forEach(function (item) {
+            var itemTotal = item.price * item.quantity
+            total += itemTotal
+            message +=
+              '• ' +
+              item.name +
+              ' x' +
+              item.quantity +
+              ' = $' +
+              itemTotal +
+              '\n'
+          })
+
+          message +=
+            '\n━━━━━━━━━━━━━━━━━━━━\n*TOTAL: $' +
+            total +
+            '*\n\n━━━━━━━━━━━━━━━━━━━━\n*Customer Details:*\nName: ________\nAddress: _______\nPhone: ________\n\nThank you for shopping at Kindred! ❤️'
+
+          window.open(
+            'https://wa.me/1234567890?text=' + encodeURIComponent(message),
+            '_blank'
+          )
+        }
+
+        function showNotification(message, type) {
+          type = type || 'success'
+          var notification = document.createElement('div')
+          notification.textContent = message
+
+          var bgColor = type === 'error' ? '#FF3B30' : '#34C759'
+
+          notification.style.cssText =
+            'position:fixed;' +
+            'bottom:24px;' +
+            'left:50%;' +
+            'transform:translateX(-50%);' +
+            'background:' +
+            bgColor +
+            ';' +
+            'color:white;' +
+            'padding:12px 24px;' +
+            'border-radius:100px;' +
+            'z-index:10000;' +
+            'font-weight:500;' +
+            'font-size:14px;' +
+            'box-shadow:0 4px 20px rgba(0,0,0,0.2);' +
+            'animation:slideUpNotif 0.3s ease;'
+
+          document.body.appendChild(notification)
+
+          setTimeout(function () {
+            notification.style.opacity = '0'
+            notification.style.transition = 'opacity 0.3s ease'
+            setTimeout(function () {
+              notification.remove()
+            }, 300)
+          }, 2600)
+        }
+
+        // ================================================================
+        // EVENT DELEGATION
+        // ================================================================
+        function handleProductClick(e) {
+          var button = e.target.closest('.btn-add-cart')
+          if (!button) return
+
+          addToCart({
+            id: button.dataset.id,
+            name: button.dataset.name,
+            price: parseFloat(button.dataset.price),
+            image: button.dataset.image
+          })
+        }
+
+        // ================================================================
+        // INITIALIZATION
+        // ================================================================
+        function init() {
+          initPreloader()
+          initCarousel()
+          renderProducts('all')
+          updateCartUI()
+
+          // Product grid click delegation
+          var productGrid = document.getElementById('featuredProducts')
+          if (productGrid) {
+            productGrid.addEventListener('click', handleProductClick)
+          }
+
+          // Cart actions delegation
+          var cartItemsContainer = document.querySelector('.cart-items')
+          if (cartItemsContainer) {
+            cartItemsContainer.addEventListener('click', function (e) {
+              var button = e.target.closest('button')
+              if (!button || !button.dataset.action) return
+
+              var id = button.dataset.id
+
+              if (button.dataset.action === 'increase') {
+                changeItemQuantity(id, 1)
+              } else if (button.dataset.action === 'decrease') {
+                changeItemQuantity(id, -1)
+              } else if (button.dataset.action === 'remove') {
+                removeItem(id)
+              }
+            })
+          }
+
+          // Cart toggle
+          var cartToggle = document.getElementById('cartToggle')
+          if (cartToggle) {
+            cartToggle.addEventListener('click', function () {
+              var cartOverlay = document.getElementById('cartOverlay')
+              if (cartOverlay) cartOverlay.classList.add('open')
+            })
+          }
+
+          // Close cart buttons
+          document.querySelectorAll('.close-cart').forEach(function (button) {
+            button.addEventListener('click', function () {
+              var cartOverlay = document.getElementById('cartOverlay')
+              if (cartOverlay) cartOverlay.classList.remove('open')
+            })
+          })
+
+          // Overlay click
+          var overlay = document.getElementById('overlay')
+          if (overlay) {
+            overlay.addEventListener('click', function () {
+              var cartOverlay = document.getElementById('cartOverlay')
+              var mobileNav = document.getElementById('mobileNav')
+              if (cartOverlay) cartOverlay.classList.remove('open')
+              if (mobileNav) mobileNav.classList.remove('open')
+              if (overlay) overlay.classList.remove('active')
+            })
+          }
+
+          // Mobile menu
+          var hamburger = document.querySelector('.hamburger')
+          if (hamburger) {
+            hamburger.addEventListener('click', function () {
+              var mobileNav = document.getElementById('mobileNav')
+              var overlay = document.getElementById('overlay')
+              if (mobileNav) mobileNav.classList.add('open')
+              if (overlay) overlay.classList.add('active')
+            })
+          }
+
+          var closeMenuBtn = document.querySelector('.close-menu')
+          if (closeMenuBtn) {
+            closeMenuBtn.addEventListener('click', function () {
+              var mobileNav = document.getElementById('mobileNav')
+              var overlay = document.getElementById('overlay')
+              if (mobileNav) mobileNav.classList.remove('open')
+              if (overlay) overlay.classList.remove('active')
+            })
+          }
+
+          // WhatsApp checkout
+          var whatsappBtn = document.getElementById('whatsappCheckoutBtn')
+          if (whatsappBtn) {
+            whatsappBtn.addEventListener('click', checkoutWhatsApp)
+          }
+
+          // Filter buttons
+          document.querySelectorAll('.filter-btn').forEach(function (button) {
+            button.addEventListener('click', function () {
+              document.querySelectorAll('.filter-btn').forEach(function (b) {
+                b.classList.remove('active')
+              })
+              button.classList.add('active')
+              currentFilter = button.dataset.filter
+              renderProducts(currentFilter)
+            })
+          })
+
+          // Theme toggle
+          var themeToggle = document.getElementById('themeToggle')
+          var themeIcon = themeToggle ? themeToggle.querySelector('i') : null
+
+          if (localStorage.getItem('theme') === 'dark') {
+            document.body.classList.add('dark')
+            if (themeIcon) {
+              themeIcon.classList.remove('fa-moon')
+              themeIcon.classList.add('fa-sun')
+            }
+          }
+
+          if (themeToggle) {
+            themeToggle.addEventListener('click', function () {
+              document.body.classList.toggle('dark')
+              var isDark = document.body.classList.contains('dark')
+              if (themeIcon) {
+                themeIcon.className = isDark ? 'fas fa-sun' : 'fas fa-moon'
+              }
+              localStorage.setItem('theme', isDark ? 'dark' : 'light')
+            })
+          }
+
+          // Newsletter forms
+          var newsletterForm = document.getElementById('newsletterForm')
+          var footerNewsletterForm = document.getElementById('footerNewsletter')
+
+          ;[newsletterForm, footerNewsletterForm].forEach(function (form) {
+            if (!form) return
+            form.addEventListener('submit', function (e) {
+              e.preventDefault()
+              var input = form.querySelector('input[type="email"]')
+              if (!input || !input.value || !input.checkValidity()) {
+                showNotification('Please enter a valid email address', 'error')
+                return
+              }
+              showNotification('Welcome to the Kindred Post!')
+              form.reset()
+            })
+          })
+
+          // Back to top
+          var backBtn = document.getElementById('backToTop')
+          window.addEventListener('scroll', function () {
+            if (backBtn) {
+              if (window.scrollY > 300) {
+                backBtn.classList.add('show')
+              } else {
+                backBtn.classList.remove('show')
+              }
+            }
+          })
+          if (backBtn) {
+            backBtn.addEventListener('click', function () {
+              window.scrollTo({ top: 0, behavior: 'smooth' })
+            })
+          }
+
+          // Keyboard Escape
+          document.addEventListener('keydown', function (e) {
+            if (e.key === 'Escape') {
+              var cartOverlay = document.getElementById('cartOverlay')
+              var mobileNav = document.getElementById('mobileNav')
+              var overlay = document.getElementById('overlay')
+              if (cartOverlay) cartOverlay.classList.remove('open')
+              if (mobileNav) mobileNav.classList.remove('open')
+              if (overlay) overlay.classList.remove('active')
+            }
+          })
+
+          // Multi-tab cart sync
+          window.addEventListener('storage', function (e) {
+            if (e.key === 'kindredCart') {
+              cart = JSON.parse(e.newValue || '[]')
+              updateCartUI()
+              renderProducts(currentFilter)
+            }
+          })
+
+          // Scroll reveal
+          document.querySelectorAll('.fade-up').forEach(function (el) {
+            observer.observe(el)
+          })
+        }
+
+        // Intersection Observer for scroll animations
+        var observer = new IntersectionObserver(
+          function (entries) {
+            entries.forEach(function (entry) {
+              if (entry.isIntersecting) {
+                entry.target.classList.add('revealed')
+              }
+            })
+          },
+          { threshold: 0.1 }
+        )
+
+        // Start everything
+        if (document.readyState === 'loading') {
+          document.addEventListener('DOMContentLoaded', init)
+        } else {
+          init()
+        }
+      })()
+    </script>
+  </body>
+</html>
